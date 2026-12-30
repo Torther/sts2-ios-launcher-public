@@ -17,6 +17,7 @@ public class CloudStoragePolicyTests
         "https://steamcloud-sgp.oss-accelerate.aliyuncs.com/2868840/abc?Signature=secret",
         "https://steamcloud-hkg.oss-accelerate.aliyuncs.com/a",
         "https://steamusercontent-a.akamaihd.net/ugc/a",
+        "https://cdn.steamusercontent.com/ugc/a",
         "https://STEAMCLOUD-SGP.oss-accelerate.aliyuncs.com/a",
     ];
 
